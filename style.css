@@ -1,0 +1,332 @@
+/* ===== Zmienne globalne ===== */
+:root {
+    --primary-color: #DC143C;
+    --secondary-color: #1a1a1a;
+    --accent-color: #FFD700;
+    --text-color: #333333;
+    --light-bg: #f5f5f5;
+    --white: #ffffff;
+}
+
+/* ===== Reset i style bazowe ===== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+    color: var(--text-color);
+    background-color: var(--light-bg);
+}
+
+/* ===== HEADER ===== */
+header {
+    background: linear-gradient(135deg, var(--primary-color) 0%, var(--secondary-color) 100%);
+    color: var(--white);
+    padding: 3rem 2rem;
+    text-align: center;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.header-title {
+    font-size: 3.5rem;
+    font-weight: 900;
+    margin-bottom: 0.5rem;
+    letter-spacing: 2px;
+    animation: slideDown 0.8s ease-out;
+}
+
+.header-subtitle {
+    font-size: 1.3rem;
+    margin-bottom: 2rem;
+    font-style: italic;
+    opacity: 0.9;
+    animation: fadeIn 1s ease-out 0.2s backwards;
+}
+
+/* Animacja slide-down */
+@keyframes slideDown {
+    from {
+        opacity: 0;
+        transform: translateY(-30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Animacja fade-in */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+    to {
+        opacity: 1;
+    }
+}
+
+/* ===== NAWIGACJA ===== */
+nav {
+    margin-top: 1.5rem;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 2rem;
+}
+
+nav a {
+    color: var(--white);
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 1.1rem;
+    padding: 0.5rem 1rem;
+    border-radius: 4px;
+    transition: all 0.3s ease;
+    position: relative;
+}
+
+nav a:hover {
+    background-color: var(--accent-color);
+    color: var(--secondary-color);
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(255, 215, 0, 0.4);
+}
+
+/* ===== MAIN CONTENT ===== */
+main {
+    max-width: 900px;
+    margin: 3rem auto;
+    padding: 2rem;
+    background-color: var(--white);
+    border-radius: 8px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+/* ===== NAGŁÓWKI ===== */
+h1 {
+    color: var(--primary-color);
+    font-size: 2.8rem;
+    margin-bottom: 2rem;
+    border-bottom: 3px solid var(--accent-color);
+    padding-bottom: 1rem;
+}
+
+h2 {
+    color: var(--secondary-color);
+    font-size: 2rem;
+    margin-top: 2.5rem;
+    margin-bottom: 1.5rem;
+    padding-left: 1rem;
+    border-left: 4px solid var(--primary-color);
+}
+
+h3 {
+    color: var(--text-color);
+    font-size: 1.6rem;
+    margin-top: 2rem;
+    margin-bottom: 1rem;
+    font-weight: 700;
+}
+
+/* ===== ARTYKUŁ ===== */
+article {
+    line-height: 1.8;
+}
+
+article p {
+    margin-bottom: 1.5rem;
+    text-align: justify;
+    font-size: 1.05rem;
+}
+
+/* ===== LINKI W ARTYKULE ===== */
+a {
+    color: var(--primary-color);
+    text-decoration: none;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+a:hover {
+    color: var(--secondary-color);
+    text-decoration: underline;
+    text-decoration-thickness: 2px;
+    text-underline-offset: 3px;
+}
+
+a:visited {
+    color: #8B0000;
+}
+
+/* ===== BLOCKQUOTE ===== */
+blockquote {
+    background-color: #f0f0f0;
+    border-left: 4px solid var(--primary-color);
+    padding: 1.5rem;
+    margin: 2rem 0;
+    font-style: italic;
+    font-size: 1.1rem;
+    color: var(--secondary-color);
+    border-radius: 4px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+}
+
+blockquote p {
+    margin-bottom: 0.5rem;
+}
+
+/* ===== LISTY ===== */
+ul, ol {
+    margin-left: 2rem;
+    margin-bottom: 1.5rem;
+}
+
+ul li, ol li {
+    margin-bottom: 0.8rem;
+    font-size: 1.05rem;
+}
+
+ul li a, ol li a {
+    color: var(--primary-color);
+    font-weight: 600;
+}
+
+/* ===== SEKCJA DYNAMICZNA ===== */
+.dynamic-section {
+    background-color: #fffbeb;
+    padding: 2rem;
+    margin-top: 3rem;
+    border-radius: 8px;
+    border-left: 4px solid var(--accent-color);
+}
+
+.dynamic-section h2 {
+    color: var(--primary-color);
+    border-left-color: var(--accent-color);
+}
+
+/* ===== PRZYCISK ===== */
+.toggle-btn {
+    background: linear-gradient(135deg, var(--primary-color), #C41E3A);
+    color: var(--white);
+    border: none;
+    padding: 1rem 2rem;
+    font-size: 1.1rem;
+    font-weight: 700;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 8px rgba(220, 20, 60, 0.3);
+}
+
+.toggle-btn:hover {
+    background: linear-gradient(135deg, #C41E3A, var(--primary-color));
+    transform: translateY(-2px);
+    box-shadow: 0 6px 16px rgba(220, 20, 60, 0.4);
+}
+
+.toggle-btn:active {
+    transform: translateY(0);
+    box-shadow: 0 2px 4px rgba(220, 20, 60, 0.3);
+}
+
+/* ===== ZAWARTOŚĆ UKRYTA/WIDOCZNA ===== */
+.hidden-content {
+    display: none;
+    opacity: 0;
+    transition: all 0.4s ease;
+}
+
+.visible-content {
+    display: block;
+    opacity: 1;
+    animation: slideIn 0.4s ease;
+    margin-top: 1.5rem;
+    padding: 1.5rem;
+    background-color: var(--white);
+    border-radius: 6px;
+    border: 1px solid var(--accent-color);
+}
+
+@keyframes slideIn {
+    from {
+        opacity: 0;
+        transform: translateY(-10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* ===== FOOTER ===== */
+footer {
+    background-color: var(--secondary-color);
+    color: var(--white);
+    text-align: center;
+    padding: 2rem;
+    margin-top: 3rem;
+    box-shadow: 0 -4px 8px rgba(0, 0, 0, 0.2);
+}
+
+footer p {
+    margin-bottom: 0.8rem;
+    font-size: 0.95rem;
+}
+
+footer a {
+    color: var(--accent-color);
+    text-decoration: none;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+footer a:hover {
+    color: var(--white);
+    text-decoration: underline;
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 768px) {
+    .header-title {
+        font-size: 2.5rem;
+    }
+
+    .header-subtitle {
+        font-size: 1rem;
+    }
+
+    nav ul {
+        gap: 1rem;
+        flex-direction: column;
+    }
+
+    h1 {
+        font-size: 2rem;
+    }
+
+    h2 {
+        font-size: 1.5rem;
+    }
+
+    h3 {
+        font-size: 1.3rem;
+    }
+
+    main {
+        margin: 1rem;
+        padding: 1.5rem;
+    }
+
+    article p {
+        text-align: left;
+    }
+}
